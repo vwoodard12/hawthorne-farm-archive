@@ -2,14 +2,12 @@ field,display_name,browse_link,external_link
 title,Title,
 creator,Creator,
 date,Date Created,
+author,Author,
 description,Description,
+transcription,Transcription
 subject,Subjects,true
-location,Location
-latitude,Latitude
-longitude,Longitude
-source,Source
-identifier,Source Identifier,,
-type,Type,
+location,Location,true
+genre,Material Type,true
+related_families,Family,true
 format,Format,
-rights,Rights,
-rightsstatement,Rights Statement,,true
+scan_date,Date of Scan
