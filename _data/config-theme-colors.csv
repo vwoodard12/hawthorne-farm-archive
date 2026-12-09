@@ -1,9 +1,9 @@
 color_class,color
-primary,#F4ECD8
+primary,"#F4ECD8"
 secondary,
-success,#4F6B47
+success,"#4F6B47"
 info,
-warning,#B8641F
+warning,"#B8641F"
 danger,
 light,
 dark,
