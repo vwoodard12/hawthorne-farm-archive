@@ -6,5 +6,6 @@ permalink: /history.html
 ---
 {% include feature/image.html objectid="HF_jpeg_027" %}
 
-# timeline for families / significant events
+## The History of 303 Grove Street
+### Significant events and the changing of hands
 {% include feature/timelinejs.html %}
