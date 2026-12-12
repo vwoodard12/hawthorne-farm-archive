@@ -4,14 +4,18 @@ layout: about
 permalink: /media.html
 
 ---
-{% include feature/image.html objectid="HF_jpeg_001;HF_jpeg_007;HF_jpeg_023" %}
+# A Semi-Biased History of Filming at My House
+In 20##, a location scout drove up our driveway and left a letter at our front door. It was a request to consider our home for a movie being filmed nearby, a movie called *Little Women*. At # years old and newly educated about scams, I was smart enough to not fall for the ruse, but in reality, we had just been approached with our first movie offer.
+
+While that -- and several others, including an episode of *Dexter*, a movie with Taraji P. Henson, a show called *The Society*, and a show called *SMILF* -- did not end up filming at our house, we had a stroke of luck in 2020. A neighbor called my mother with the news that George Clooney was directing a new film and wanted to use our house as a set. Again, it seemed like a joke, but the location scout we had worked with several times was working with the famous actor on a new film, *The Tender Bar*. The film is based on an autobiography by J. R. Moehringer. Clooney had requested to see the scout's archives in search of a specific-looking home, and when he saw our photos, he wanted to film here.
+
+In January 2021, after a series of other movie-people had come for walkthroughs and details, George Clooney walked through our front door and introduced himself to myself, my sister, and my mom. They were interested in a few rooms; the kitchen, front entryway, a main hallway, the upstairs hallway, my parents' bedroom, and my bedroom. So, that day, I had to walk George Clooney down the hallway to show him *my bedroom*.
+
+The movie premiered in theatres in December 2021 and now streams on Amazon Prime Video. See the trailer below.
 
 ---
-The history of 303 Grove Street, also known as the Lee Estate or Hawthorne Farm at various points in its existence, begins with its construction in 1897. The manor home was built to be the center point of a 600-acre farm owned by George C. Lee Jr., a investment banker from Boston. He and his family moved onto the farm upon the completion of the home's construction and lived there for more than half a century.
 
-{% include feature/button.html text="Read more about the Lee Family" link="https://collectionbuilder.github.io/vwoodard12/hawthorne-farm-archive/Lee-family.html" color="#7a1f2b" %}
-
-George C. Lee had a sister, Alice Hathaway Lee; she passed away in 1884 at the age of 22 due to complications from childbirth. Her most memorable trait was her marriage to 26th President of the United States, Theodore Roosevelt. They shared one daughter, Alice Lee Roosevelt, a notable troublemaker. It is unconfirmed, although suspected, whether any Roosevelts were ever in residence at the Lee Estate house.
+{% include feature/video.html objectid="[https://www.youtube.com/watch?v=dbKNr3wuiuQ](https://youtu.be/5-DS9vtLeEs?si=dmEUBU-y1dY-bx6D)" width="50" caption="The Tender Bar - Official Trailer | Prime Video" %}
 
 ---
 
