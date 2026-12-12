@@ -4,7 +4,7 @@ layout: about
 permalink: /Lee-family.html
 
 ---
-{% include feature/image.html objectid="HF_jpeg_001;HF_jpeg_007;HF_jpeg_023" "height: 75%"}
+{% include feature/image.html objectid="HF_jpeg_001;HF_jpeg_007;HF_jpeg_023" "height: 75%" %}
 
 ---
 The history of 303 Grove Street, also known as the Lee Estate or Hawthorne Farm at various points in its existence, begins with its construction in 1897. The manor home was built to be the center point of a 600-acre farm owned by George C. Lee Jr., a investment banker from Boston. He and his family moved onto the farm upon the completion of the home's construction and lived there for more than half a century.
