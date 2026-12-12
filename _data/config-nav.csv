@@ -1,9 +1,10 @@
 display_name,stub,dropdown_parent
 Home,/
 Browse,/browse.html
-History,/history.html
+History,,
+History of the Property/history.html,History
 The Lee Family,/Lee-family.html,History
 Subjects,/subjects.html
 Timeline,/timeline.html
-Data,/data.html,About
+Data,/data.html
 About,/about.html
