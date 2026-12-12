@@ -2,7 +2,8 @@ display_name,stub,dropdown_parent
 Home,/
 Browse,/browse.html
 History,/history.html
+The Lee Family,/Lee-family.html,History
 Subjects,/subjects.html
 Timeline,/timeline.html
-Data,/data.html
+Data,/data.html,About
 About,/about.html
