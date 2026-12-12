@@ -1,3 +1,3 @@
-# H1 **The History of 303 Grove Street**
+# **The History of 303 Grove Street**
 
 
