@@ -20,13 +20,12 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-gh
 # SITE SETTINGS
 #
 # title of site appears in banner
-title: Hawthorne Farm
+title: HAWTHORNE FARM
 # tagline, a short phrase that will appear throughout the site in the top banner
 tagline: The History and Families of the Lee Estate
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "CollectionBuilder-GH is a template for creating small digital collection exhibits on GitHub Pages designed for teaching digital library skills"
-# creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
+description: "The 'white house on a hill' has been a crowning jewel of Massachusetts suburb Westwood for over a century; this website documents the many phases of the manor home, including four families, several scandals, features in media, and what current owners Eric and Julia are doing to continue to preserve the history, both past and present, of this majestic house.
 author: Vivienne A. Woodard
 
 ##########
