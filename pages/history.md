@@ -6,6 +6,8 @@ permalink: /history.html
 ---
 {% include feature/image.html objectid="HF_jpeg_013" %}
 
+{% include feature/nav-menu.html sections="About the Lee Family;About the Sarkis Family;About Media Projects" %}
+
 ---
 The history of 303 Grove Street, also known as the Lee Estate or Hawthorne Farm at various points in its existence, begins with its construction in 1897. The manor home was built to be the center point of a 600-acre farm owned by George C. Lee Jr., a investment banker from Boston. He and his family moved onto the farm upon the completion of the home's construction and lived there for more than half a century.
 
@@ -17,6 +19,11 @@ The Lees then sold the property to Charles Sarkis, a local restauranteur, and hi
 
 {% include feature/button.html text="Read more about the Sarkis Family" link="https://vwoodard12.github.io/hawthorne-farm-archive/Sarkis-family.html" color="light" centered="true" %}
 
+[ Woodard Section Here ]
+
+Since restoring the home to its former glory and updating it for comfortable living, the Woodard family has opened its doors to the public; Hawthorne Farm has hosted countless parties, fundraisers, galas, engagement parties, weddings, and holiday events. The house has also been used as a set for several film projects.
+
+{% include feature/button.html text="Read more about Hawthorne Farm in media" link="https://vwoodard12.github.io/hawthorne-farm-archive/media.html" color="light" centered="true" %}
 
 ---
 ---
