@@ -2,6 +2,14 @@
 # default "About" page layout
 layout: default
 ---
+{% if page.url != "/" %}
+  {% if page.banner %}
+  <div class="page-strip">
+    <img src="{{ page.banner | relative_url }}" alt="{{ page.banner_alt }}">
+  </div>
+  {% endif %}
+{% endif %}
+
 <div class="container my-4 about-contents">
 {{ content }}
 </div>
