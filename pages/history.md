@@ -23,7 +23,7 @@ The Lees then sold the property to Charles Sarkis, a local restauranteur, and hi
 
 Since restoring the home to its former glory and updating it for comfortable living, the Woodard family has opened its doors to the public; Hawthorne Farm has hosted countless parties, fundraisers, galas, engagement parties, weddings, and holiday events. The house has also been used as a set for several film projects.
 
-{% include feature/button.html text="Read more about Hawthorne Farm in media" link="https://vwoodard12.github.io/hawthorne-farm-archive/media.html" color="light" centered="true" %}
+{% include feature/button.html text="Read more about Hawthorne Farm in media" link="https://vwoodard12.github.io/hawthorne-farm-archive/media.html" color="success" centered="true" %}
 
 ---
 ---
