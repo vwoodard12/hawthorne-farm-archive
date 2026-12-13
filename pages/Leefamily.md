@@ -1,5 +1,7 @@
 ---
 title: The Lee Family
+banner: /objects/HF_jpeg_014.jpg
+banner_alt: Barn at Hawthorne Farm
 layout: about
 permalink: /Lee-family.html
 
