@@ -18,9 +18,10 @@ The movie premiered in theatres in December 2021 and now streams on Amazon Prime
 
 ---
 
-{% include feature/video.html objectid="[https://www.youtube.com/watch?v=dbKNr3wuiuQ](https://youtu.be/5-DS9vtLeEs?si=dmEUBU-y1dY-bx6D)" width="20" caption="The Tender Bar - Official Trailer | Prime Video" %}
+{% include feature/video.html objectid="[https://www.youtube.com/watch?v=dbKNr3wuiuQ](https://youtu.be/5-DS9vtLeEs?si=dmEUBU-y1dY-bx6D)" width="20" caption="The Tender Bar - Official Trailer | Prime Video" width="50" %}
 
 ---
 
+In October 2021, the Masterclass program approached us about using our ballroom for an educational course.
 
 
