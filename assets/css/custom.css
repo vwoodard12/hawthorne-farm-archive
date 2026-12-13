@@ -24,3 +24,31 @@ a:hover { color: #3d1016; }
 /* Navbar */
 .navbar { background-color: #7a1f2b !important; }
 .navbar .nav-link { color: #fff !important; }
+
+/* Blue buttons */
+.btn-primary {
+  background-color: #7a1f2b;
+  border-color: #7a1f2b;
+  color: #f7f3ee;
+}
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: #5a1620;
+  border-color: #5a1620;
+  color: #fff;
+}
+
+/* Green buttons (includes the search button) */
+.btn-success {
+  background-color: #7a1f2b;
+  border-color: #7a1f2b;
+  color: #f7f3ee;
+}
+.btn-success:hover,
+.btn-success:focus,
+.btn-success:active {
+  background-color: #5a1620;
+  border-color: #5a1620;
+  color: #fff;
+}
