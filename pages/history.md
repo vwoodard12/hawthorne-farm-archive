@@ -11,7 +11,12 @@ The history of 303 Grove Street, also known as the Lee Estate or Hawthorne Farm 
 
 {% include feature/button.html text="Read more about the Lee Family" link="https://vwoodard12.github.io/hawthorne-farm-archive/Lee-family.html" color="dark" centered="true" %}
 
-George C. Lee had a sister, Alice Hathaway Lee; she passed away in 1884 at the age of 22 due to complications from childbirth. Her most memorable trait was her marriage to 26th President of the United States, Theodore Roosevelt. They shared one daughter, Alice Lee Roosevelt, a notable troublemaker. It is unconfirmed, although suspected, whether any Roosevelts were ever in residence at the Lee Estate house.
+The Lee family estate continued to run as a functional 600-acre farm until the 1970s. Several newspapers report that a group of Latvian families were in conversations with the family to convert the property into a cultural center. The center would include a museum and archives, a classroom, religious and social spaces, and residences for an overseer. Due to concerns from the town, however, regarding traffic and taxes, the deal was not supported by the town and eventually fell through.
+
+The Lees then sold the property to Charles Sarkis, a local restauranteur, and his family. Sarkis was the founder of the Westwood Restaurant Group, later known as the Back Bay Restaurant Group, which ran upwards of 40 restaurants in the Greater Boston area. Familiar names include Joe's American Bar and Grill, Papa Razzi, and Abe and Louie's. It has long been rumored that Sarkis was connected to a Boston crime family and was involved in criminal activity while living on Grove Stret.
+
+{% include feature/button.html text="Read more about the Sarkis Family" link="https://vwoodard12.github.io/hawthorne-farm-archive/Sarkis-family.html" color="light" centered="true" %}
+
 
 ---
 ---
