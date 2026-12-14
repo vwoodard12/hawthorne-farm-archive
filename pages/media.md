@@ -5,7 +5,7 @@ permalink: /media.html
 
 ---
 ### Hawthorne Farm in the Media
-**Told by a semi-biased primary source**
+*Told by a semi-biased primary source*
 
 {% include feature/nav-menu.html sections="The Tender Bar;Masterclass Course;Boston Bombing Documentary" %}
 
@@ -29,8 +29,6 @@ They filmed for two days, which equates to about five minutes of screen time in 
 {% include feature/video.html objectid="[https://www.youtube.com/watch?v=dbKNr3wuiuQ](https://youtu.be/5-DS9vtLeEs?si=dmEUBU-y1dY-bx6D)" width="25" caption="The Tender Bar - Official Trailer | Prime Video" width=300px %}
 
 ---
-
-[ George Clooney experience here ]
 
 ## Masterclass Course
 In October 2021, the Masterclass program approached us about using our ballroom for an educational course. Here are images taken during filming, which lasted about two weeks.
