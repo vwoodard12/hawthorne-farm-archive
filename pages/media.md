@@ -11,6 +11,8 @@ permalink: /media.html
 
 In 2018, a location scout drove up our driveway and left a letter at our front door. It was a request to consider our home for a movie being filmed nearby, a movie called *Little Women*. At 14 years old and newly educated about scams, I was smart enough to not fall for the ruse, but in reality, we had just been approached with our first movie offer.
 
+{% include feature/card.html header="*Little Women* scouting offer" text="The letter we received from a location scout" objectid="HF_jpeg_043" width="25" centered=true %}
+
 While that -- and several others, including an episode of *Dexter*, a movie with Taraji P. Henson, a show called *The Society*, and a show called *SMILF* -- did not end up filming at our house, we had a stroke of luck in 2020. A neighbor called my mother with the news that George Clooney was directing a new film and wanted to use our house as a set. Again, it seemed like a joke, but the location scout we had worked with several times was working with the famous actor on a new film, *The Tender Bar*. The film is based on an autobiography by J. R. Moehringer. Clooney had requested to see the scout's archives in search of a specific-looking home, and when he saw our photos, he wanted to film here.
 
 ---
