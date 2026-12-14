@@ -28,6 +28,11 @@
 {%- assign carousel-items = carousel-items | where_exp: 'item','item.parentid == nil' -%}
 {% endif %}
 
+{%- if include.objectid -%}
+{%- assign carousel-ids = include.objectid | split: ";" -%}
+{%- assign carousel-items = carousel-items | where_exp: "item", "carousel-ids contains item.objectid" -%}
+{%- endif -%}
+
 {%- assign carousel-max = include.max | default: 9 -%}
 {%- assign btn-color = include.btn-color | default: "primary" -%}
 {%- assign btn-text = include.btn-text | default: "View Item" -%}
