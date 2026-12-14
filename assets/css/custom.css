@@ -53,3 +53,9 @@ a:hover { color: #3d1016; }
   color: #fff;
 }
 
+.card .btn {
+  font-size: 0.75rem;
+  padding: 0.15rem 0.5rem;
+  line-height: 1.2;
+}
+
