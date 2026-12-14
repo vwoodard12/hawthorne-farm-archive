@@ -32,8 +32,6 @@ Since restoring the home to its former glory and updating it for comfortable liv
 ---
 
 ## Timeline of the Property
-### **The History of 303 Grove Street**
-{: style="color: #7a1f2b; font-family: 'Georgia', serif"}
 Significant events and the changing of hands
 {: style="color: #7a1f2b; font-family: 'Georgia', serif;"}
 
