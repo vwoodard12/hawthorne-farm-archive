@@ -22,7 +22,7 @@ The movie premiered in theatres in December 2021 and now streams on Amazon Prime
 
 ---
 
-{% include feature/video.html objectid="[https://www.youtube.com/watch?v=dbKNr3wuiuQ](https://youtu.be/5-DS9vtLeEs?si=dmEUBU-y1dY-bx6D)" width="20" caption="The Tender Bar - Official Trailer | Prime Video" width=300px %}
+{% include feature/video.html objectid="[https://www.youtube.com/watch?v=dbKNr3wuiuQ](https://youtu.be/5-DS9vtLeEs?si=dmEUBU-y1dY-bx6D)" width="25" caption="The Tender Bar - Official Trailer | Prime Video" width=300px %}
 
 ---
 
@@ -40,6 +40,6 @@ Our most recent project was in collaboration with the Netflix project *American 
 
 ---
 
-{% include feature/video.html objectid="[[https://www.youtube.com/watch?v=dbKNr3wuiuQ](https://youtu.be/5-DS9vtLeEs?si=dmEUBU-y1dY-bx6D)](https://youtu.be/rYZSercMKJA?si=EpMuJVtQ6UqAOimY)" width="20" caption="American Manhunt: The Boston Marathon Bombing" width=300px %}
+{% include feature/video.html objectid="[[https://www.youtube.com/watch?v=dbKNr3wuiuQ](https://youtu.be/5-DS9vtLeEs?si=dmEUBU-y1dY-bx6D)](https://youtu.be/rYZSercMKJA?si=EpMuJVtQ6UqAOimY)" width="20" caption="American Manhunt: The Boston Marathon Bombing" width="25" %}
 
 ---
