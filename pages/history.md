@@ -36,9 +36,9 @@ Since restoring the home to its former glory and updating it for comfortable liv
 ---
 ---
 
-## Timeline of the Property
+## **Timeline of the Property**
 {: .text-center}
-Significant events and the changing of hands
+*Significant events and the changing of hands*
 {: .text-center}
 
 {% include feature/timelinejs.html %}
