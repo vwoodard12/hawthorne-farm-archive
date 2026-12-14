@@ -31,7 +31,13 @@ In October 2021, the Masterclass program approached us about using our ballroom 
 
 {% include feature/image.html objectid="HF_jpeg_059;HF_jpeg_065;HF_jpeg_064" %}
 
+---
+
 ## Boston Bombing Documentary
-Our most recent project was in collaboration with the Netflix project *American Manhunt: The Boston Marathon Bombing*. Several interviews were conducted in various rooms of the house.
+Our most recent project was in collaboration with the Netflix project *American Manhunt: The Boston Marathon Bombing*. Several interviews were conducted in various rooms of the house. See the trailer below.
 
+---
 
+{% include feature/video.html objectid="[[https://www.youtube.com/watch?v=dbKNr3wuiuQ](https://youtu.be/5-DS9vtLeEs?si=dmEUBU-y1dY-bx6D)](https://youtu.be/rYZSercMKJA?si=EpMuJVtQ6UqAOimY)" width="20" caption="American Manhunt: The Boston Marathon Bombing" width=300px %}
+
+---
