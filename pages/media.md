@@ -16,7 +16,7 @@ While that -- and several others, including an episode of *Dexter*, a movie with
 ## The Tender Bar
 In January 2021, after a series of other movie-people had come for walkthroughs and details, George Clooney walked through our front door and introduced himself to myself, my sister, and my mom. They were interested in a few rooms; the kitchen, front entryway, a main hallway, the upstairs hallway, my parents' bedroom, and my bedroom. So, that day, I had to walk George Clooney down the hallway to show him *my bedroom*.
 
-The movie premiered in theatres in December 2021 and now streams on Amazon Prime Video. See the trailer below.
+The movie premiered in theatres in December 2021 and now streams on Amazon Prime Video. See the trailer below (see Hawthorne Farm at 1:31-1:43).
 
 ---
 
@@ -34,7 +34,7 @@ In October 2021, the Masterclass program approached us about using our ballroom 
 ---
 
 ## Boston Bombing Documentary
-Our most recent project was in collaboration with the Netflix project *American Manhunt: The Boston Marathon Bombing*. Several interviews were conducted in various rooms of the house. See the trailer below.
+Our most recent project was in collaboration with the Netflix project *American Manhunt: The Boston Marathon Bombing*. Several interviews were conducted in various rooms of the house. Interviews with Karen and Kevin McWatters were filmed at Hawthorne Farm. See the trailer below (Karen is featured at 1:25).
 
 ---
 
