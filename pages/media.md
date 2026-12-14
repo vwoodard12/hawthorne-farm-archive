@@ -34,7 +34,7 @@ They filmed for two days, which equates to about five minutes of screen time in 
 ## Masterclass Course
 In October 2021, the Masterclass program approached us about using our ballroom for an educational course. Here are images taken during filming, which lasted about two weeks.
 
-{% include feature/image.html objectid="HF_jpeg_059;HF_jpeg_065;HF_jpeg_064" %}
+{% include feature/image.html objectid="HF_jpeg_059;HF_jpeg_065;HF_jpeg_064" width="75" %}
 
 ---
 
@@ -43,6 +43,6 @@ Our most recent project was in collaboration with the Netflix project *American 
 
 ---
 
-{% include feature/video.html objectid="[[https://www.youtube.com/watch?v=dbKNr3wuiuQ](https://youtu.be/5-DS9vtLeEs?si=dmEUBU-y1dY-bx6D)](https://youtu.be/rYZSercMKJA?si=EpMuJVtQ6UqAOimY)" width="20" caption="American Manhunt: The Boston Marathon Bombing" width="25" %}
+{% include feature/video.html objectid="[[https://www.youtube.com/watch?v=dbKNr3wuiuQ](https://youtu.be/5-DS9vtLeEs?si=dmEUBU-y1dY-bx6D)](https://youtu.be/rYZSercMKJA?si=EpMuJVtQ6UqAOimY)" width="20" caption="American Manhunt: The Boston Marathon Bombing" width="75" %}
 
 ---
