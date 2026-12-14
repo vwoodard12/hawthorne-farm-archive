@@ -18,7 +18,11 @@ While that -- and several others, including an episode of *Dexter*, a movie with
 ## The Tender Bar
 In January 2021, after a series of other movie-people had come for walkthroughs and details, George Clooney walked through our front door and introduced himself to myself, my sister, and my mom. They were interested in a few rooms; the kitchen, front entryway, a main hallway, the upstairs hallway, my parents' bedroom, and my bedroom. So, that day, I had to walk George Clooney down the hallway to show him *my bedroom*.
 
-The movie premiered in theatres in December 2021 and now streams on Amazon Prime Video. See the trailer below (see Hawthorne Farm at 1:31-1:43).
+In March 2021, a crew of around 200 people took over our entire home and property for about a week; two days of prep, two days of filming, and three days of clean-up. COVID-19 policies were still in place, so most people in the photos are wearing masks.
+
+{% include index/carousel.html objectid="HF_jpeg_046;HF_jpeg_047;HF_jpeg_048;HF_jpeg_052;HF_jpeg_067;HF_jpeg_068;HF_jpeg_070" %}
+
+They filmed for two days, which equates to about five minutes of screen time in the film. The movie premiered in theatres in December 2021 and now streams on Amazon Prime Video. See the trailer below (see Hawthorne Farm at 1:31-1:43).
 
 ---
 
