@@ -27,33 +27,32 @@ a:hover { color: #3d1016; }
 .navbar { background-color: #7a1f2b !important; }
 .navbar .nav-link { color: #fff !important; }
 
-/* Blue buttons */
-.btn-primary {
-  background-color: #7a1f2b;
-  border-color: #7a1f2b;
-  color: #f7f3ee;
-}
-.btn-primary:hover,
-.btn-primary:focus,
-.btn-primary:active {
-  background-color: #5a1620;
-  border-color: #5a1620;
-  color: #fff;
-}
-
-/* Green buttons (includes the search button) */
+/* Buttons */
+.btn-primary,
+.btn-secondary,
+.btn-info,
 .btn-success {
   background-color: #7a1f2b;
   border-color: #7a1f2b;
   color: #f7f3ee;
 }
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-info:hover,
 .btn-success:hover,
+.btn-primary:focus,
+.btn-secondary:focus,
+.btn-info:focus,
 .btn-success:focus,
-.btn-success:active {
+.btn-primary.active,
+.btn-secondary.active,
+.btn-info.active,
+.btn-success.active {
   background-color: #5a1620;
   border-color: #5a1620;
   color: #fff;
 }
+
 
 .card .btn {
   width: auto;
