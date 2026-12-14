@@ -13,4 +13,4 @@ Charles F. Sarkis was born in 1940 in Milton, Massachusetts. He obtained an unde
 
 In the 1970s, Sarkis and his family purchased Hawthorne Farm from the Lee family.
 
-For more information, please visit [https://www.dignitymemorial.com/obituaries/north-palm-beach-fl/charles-sarkis-7788603].
+For more information, please visit [Charles F. Sarkis' obituary page](https://www.dignitymemorial.com/obituaries/north-palm-beach-fl/charles-sarkis-7788603).
