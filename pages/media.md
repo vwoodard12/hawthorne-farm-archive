@@ -4,7 +4,7 @@ layout: about
 permalink: /media.html
 
 ---
-{% include feature/jumbotron.html objectid="HF_jpeg_013" heading="History of the Property" text="Told by a semi-biased primary source" heading_level="h1" %}
+{% include feature/jumbotron.html objectid="HF_jpeg_013" heading="Hawthorne Farm in Media" text="Told by a semi-biased primary source" heading_level="h1" %}
 *Told by a semi-biased primary source*
 
 {% include feature/nav-menu.html sections="The Tender Bar;Masterclass Course;Boston Bombing Documentary" %}
