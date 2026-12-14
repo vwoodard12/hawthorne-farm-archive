@@ -4,7 +4,7 @@ layout: about
 permalink: /history.html
 
 ---
-{% include feature/image.html objectid="HF_jpeg_013" width="50" %}
+{% include feature/jumbotron.html objectid="HF_jpeg_013" %}
 
 {% include feature/nav-menu.html sections="About the Lee Family;About the Sarkis Family;Hawthorne Farm in the Media;Timeline of the Property" %}
 
