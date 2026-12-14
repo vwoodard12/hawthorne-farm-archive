@@ -13,6 +13,8 @@ In 2018, a location scout drove up our driveway and left a letter at our front d
 
 While that -- and several others, including an episode of *Dexter*, a movie with Taraji P. Henson, a show called *The Society*, and a show called *SMILF* -- did not end up filming at our house, we had a stroke of luck in 2020. A neighbor called my mother with the news that George Clooney was directing a new film and wanted to use our house as a set. Again, it seemed like a joke, but the location scout we had worked with several times was working with the famous actor on a new film, *The Tender Bar*. The film is based on an autobiography by J. R. Moehringer. Clooney had requested to see the scout's archives in search of a specific-looking home, and when he saw our photos, he wanted to film here.
 
+---
+
 ## The Tender Bar
 In January 2021, after a series of other movie-people had come for walkthroughs and details, George Clooney walked through our front door and introduced himself to myself, my sister, and my mom. They were interested in a few rooms; the kitchen, front entryway, a main hallway, the upstairs hallway, my parents' bedroom, and my bedroom. So, that day, I had to walk George Clooney down the hallway to show him *my bedroom*.
 
