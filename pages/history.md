@@ -14,7 +14,12 @@ The history of 303 Grove Street, also known as the Lee Estate or Hawthorne Farm 
 
 {% include feature/button.html text="Read more about the Lee Family" link="https://vwoodard12.github.io/hawthorne-farm-archive/Lee-family.html" color="success" centered="true" %}
 
-The Lee family estate continued to run as a functional 600-acre farm until the 1970s. Several newspapers report that a group of Latvian families were in conversations with the family to convert the property into a cultural center. The center would include a museum and archives, a classroom, religious and social spaces, and residences for an overseer. Due to concerns from the town, however, regarding traffic and taxes, the deal was not supported by the town and eventually fell through. {% include feature/pdf.html objectid="HF_pdf_004" width="50" %}
+
+<div class="col-md-6 float-md-end ms-md-3">
+{% include feature/pdf.html objectid="HF_pdf_004" %}
+</div>
+The Lee family estate continued to run as a functional 600-acre farm until the 1970s. Several newspapers report that a group of Latvian families were in conversations with the family to convert the property into a cultural center. The center would include a museum and archives, a classroom, religious and social spaces, and residences for an overseer. Due to concerns from the town, however, regarding traffic and taxes, the deal was not supported by the town and eventually fell through.
+<div class="clearfix"></div>
 
 ## About the Sarkis Family
 The Lees then sold the property to Charles Sarkis, a local restauranteur, and his family. Sarkis was the founder of the Westwood Restaurant Group, later known as the Back Bay Restaurant Group, which ran upwards of 40 restaurants in the Greater Boston area. Familiar names include Joe's American Bar and Grill, Papa Razzi, and Abe and Louie's. It has long been rumored that Sarkis was connected to a Boston crime family and was involved in criminal activity while living on Grove Stret.
