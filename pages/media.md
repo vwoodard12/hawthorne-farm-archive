@@ -36,8 +36,6 @@ In October 2021, the Masterclass program approached us about using our ballroom 
 
 {% include feature/image.html objectid="HF_jpeg_059;HF_jpeg_065;HF_jpeg_064" width="75" %}
 
----
-
 ## Boston Bombing Documentary
 Our most recent project was in collaboration with the Netflix project *American Manhunt: The Boston Marathon Bombing*. Several interviews were conducted in various rooms of the house. Interviews with Karen and Kevin McWatters were filmed at Hawthorne Farm. See the trailer below (Karen is featured at 1:25).
 
