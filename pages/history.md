@@ -37,7 +37,8 @@ Since restoring the home to its former glory and updating it for comfortable liv
 ---
 
 ## Timeline of the Property
+{: .text-center}
 Significant events and the changing of hands
-{: style="color: #7a1f2b; font-family: 'Georgia', serif;"}
+{: .text-center}
 
 {% include feature/timelinejs.html %}
