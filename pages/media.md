@@ -22,6 +22,14 @@ The movie premiered in theatres in December 2021 and now streams on Amazon Prime
 
 ---
 
-In October 2021, the Masterclass program approached us about using our ballroom for an educational course.
+[ George Clooney experience here ]
+
+### Masterclass Course
+In October 2021, the Masterclass program approached us about using our ballroom for an educational course. Here are images taken during filming, which lasted about two weeks.
+
+{% include feature/image.html objectid="HF_jpeg_059;HF_jpeg_065;HF_jpeg_064" %}
+
+### Boston Bombing Documentary
+Our most recent project was in collaboration with the Netflix project *American Manhunt: The Boston Marathon Bombing*. Several interviews were conducted in various rooms of the house.
 
 
