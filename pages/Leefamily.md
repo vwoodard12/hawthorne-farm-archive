@@ -12,7 +12,7 @@ The history of 303 Grove Street, also known as the Lee Estate or Hawthorne Farm 
 
 {% include index/carousel.html objectid="HF_jpeg_001;HF_jpeg_002;HF_jpeg_003;HF_jpeg_004;HF_jpeg_005;HF_jpeg_007;HF_jpeg_011;HF_jpeg_019;HF_jpeg_023" width="25"%}
 
-George C. Lee had a sister, Alice Hathaway Lee; she passed away in 1884 at the age of 22 due to complications from childbirth. Her most memorable trait was her marriage to 26th President of the United States, Theodore Roosevelt. They shared one daughter, Alice Lee Roosevelt, a notable troublemaker. It is unconfirmed, although suspected, whether any Roosevelts were ever in residence at the Lee Estate house.
+George C. Lee had a sister, Alice Hathaway Lee; she passed away in 1884 at the age of 22 due to complications from childbirth. She was married to the 26th President of the United States, Theodore Roosevelt. They shared one daughter, Alice Lee Roosevelt, a notable troublemaker. It is unconfirmed, although suspected, whether any Roosevelts were ever in residence at the Lee Estate house.
 
 ---
 
